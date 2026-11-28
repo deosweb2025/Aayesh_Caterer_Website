@@ -150,6 +150,83 @@ export default function Services({ onOpenMedia }: ServicesProps) {
             })}
           </div>
 
+          {/* Official Menu & Price List */}
+          <div id="menu-prices" className="mt-18">
+            <div className="mb-10 text-center">
+              <span className="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.24em] text-[#B91C1C]">
+                <span className="h-px w-8 bg-[#C59B43]" />
+                <span>Aayesh Caterer • Special Menu</span>
+                <span className="h-px w-8 bg-[#C59B43]" />
+              </span>
+              <h3 className="font-display mt-2.5 text-3xl font-semibold text-[#1A1714] sm:text-5xl">
+                Signature Dishes, Combos &amp; Pricing
+              </h3>
+              <p className="mx-auto mt-2.5 max-w-2xl text-sm text-[#5C554C] sm:text-base">
+                Freshly prepared starters, meal combos, and royal biriyani specials available for pre-order and event catering.
+              </p>
+            </div>
+
+            <div className="grid gap-6 md:grid-cols-2">
+              {siteData.menuCategories.map((cat) => (
+                <div
+                  key={cat.id}
+                  className="flex flex-col justify-between rounded-3xl border border-[#C59B43]/40 bg-white p-6 shadow-lg shadow-[#C59B43]/10 sm:p-8"
+                >
+                  <div>
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#C59B43]/25 pb-4">
+                      <h4 className="font-display text-2xl font-semibold text-[#1A1714] sm:text-3xl">
+                        {cat.title}
+                      </h4>
+                      <span
+                        className={`rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-[0.18em] ${
+                          cat.id === "biriyani-chaap"
+                            ? "bg-[#15803D]/15 text-[#15803D]"
+                            : "bg-[#B91C1C]/10 text-[#B91C1C]"
+                        }`}
+                      >
+                        {cat.badge}
+                      </span>
+                    </div>
+
+                    <ul className="mt-5 divide-y divide-[#C59B43]/20">
+                      {cat.items.map((item) => (
+                        <li
+                          key={item.name}
+                          className="flex items-center justify-between gap-4 py-3 text-sm sm:text-base"
+                        >
+                          <span className="font-medium text-[#1A1714]">
+                            {item.name}
+                          </span>
+                          <span className="shrink-0 font-display text-lg font-bold text-[#B91C1C]">
+                            {item.price}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {cat.note && (
+                    <div className="mt-5 rounded-xl border border-[#15803D]/25 bg-[#15803D]/8 px-4 py-2.5 text-xs font-semibold text-[#15803D]">
+                      Note: {cat.note}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 flex justify-center">
+              <a
+                href={siteData.contact.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-[#15803D] px-7 py-3.5 text-xs font-bold uppercase tracking-[0.16em] text-white shadow-lg transition hover:bg-[#14532D]"
+              >
+                <Phone className="h-4 w-4" />
+                <span>Order Menu / Request Custom Quote on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
           {/* Social & Milestone Celebrations */}
           <div className="mt-18">
             <div className="mb-8 text-center">

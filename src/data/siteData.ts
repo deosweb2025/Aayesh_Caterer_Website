@@ -374,6 +374,56 @@ export const siteData = {
     },
   ],
 
+  menuCategories: [
+    {
+      id: "fish-starters",
+      title: "Fish & Seafood Starters",
+      badge: "Kolkata Classics",
+      note: "",
+      items: [
+        { name: "Fish Fry", price: "₹80/-" },
+        { name: "Fish Butter Fry", price: "₹80/-" },
+        { name: "Fish Kabiraji", price: "₹100/-" },
+        { name: "Baby Fish Fry", price: "₹30/-" },
+        { name: "Lotey Fry", price: "₹40/-" },
+        { name: "Golden Prawn Fry (4 Pcs)", price: "₹100/-" },
+        { name: "Kolkata Bhetki Fish Fry", price: "₹120/-" },
+      ],
+    },
+    {
+      id: "chicken-starters",
+      title: "Chicken Starters",
+      badge: "Fresh & Crispy",
+      note: "",
+      items: [
+        { name: "Chicken Kebab (4 Pcs)", price: "₹100/-" },
+        { name: "Chicken Pakoda (3 Pcs)", price: "₹50/-" },
+        { name: "Chicken Momo", price: "On Order" },
+      ],
+    },
+    {
+      id: "combos",
+      title: "Signature Meal Combos",
+      badge: "Popular Combos",
+      note: "",
+      items: [
+        { name: "Fried Rice + Chilli Chicken (2 Pcs)", price: "₹100/-" },
+        { name: "Basanti Pulao + Chicken Kasha (2 Pcs)", price: "₹100/-" },
+      ],
+    },
+    {
+      id: "biriyani-chaap",
+      title: "Biriyani & Chaap Specials",
+      badge: "Advance Order",
+      note: "1 Day Advance Order Required (একদিন আগে অর্ডার করতে হবে)",
+      items: [
+        { name: "Mutton Biriyani", price: "₹225/-" },
+        { name: "Chicken Biriyani", price: "₹130/-" },
+        { name: "Chicken Chaap", price: "₹80/-" },
+      ],
+    },
+  ],
+
   services: [
     {
       number: "01",

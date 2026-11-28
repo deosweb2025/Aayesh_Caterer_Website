@@ -481,6 +481,47 @@ export default function Home({ onOpenMedia }: HomeProps) {
               </motion.button>
             ))}
           </div>
+          {/* Quick Menu & Combo Pricing Glimpse */}
+          <div className="mt-10 rounded-3xl border border-[#C59B43]/40 bg-white/90 p-6 shadow-lg backdrop-blur-sm sm:p-8">
+            <div className="flex flex-col justify-between gap-4 border-b border-[#C59B43]/25 pb-5 sm:flex-row sm:items-center">
+              <div>
+                <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#B91C1C]">
+                  Popular Starters, Combos &amp; Biriyani
+                </span>
+                <h3 className="font-display mt-1 text-2xl font-semibold text-[#1A1714] sm:text-3xl">
+                  Signature Menu &amp; Pricing Highlights
+                </h3>
+              </div>
+              <Link
+                to="/services#menu-prices"
+                className="inline-flex w-fit items-center gap-2 rounded-full bg-[#B91C1C] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-md transition hover:bg-[#991B1B]"
+              >
+                <span>View Full Menu &amp; Prices</span>
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+
+            <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { name: "Kolkata Bhetki Fish Fry", price: "₹120/-" },
+                { name: "Fish Kabiraji", price: "₹100/-" },
+                { name: "Basanti Pulao + Chicken Kasha", price: "₹100/-" },
+                { name: "Mutton Biriyani (1 Day Advance)", price: "₹225/-" },
+              ].map((m) => (
+                <div
+                  key={m.name}
+                  className="flex items-center justify-between gap-3 rounded-xl border border-[#C59B43]/30 bg-[#FAF7F0] px-4 py-3"
+                >
+                  <span className="text-xs font-semibold text-[#1A1714] sm:text-sm">
+                    {m.name}
+                  </span>
+                  <span className="shrink-0 font-display text-lg font-bold text-[#B91C1C]">
+                    {m.price}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
         </Container>
       </section>
 
