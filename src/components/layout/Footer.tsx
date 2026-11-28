@@ -74,14 +74,16 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand Column */}
           <div className="lg:col-span-5">
-            <Link to="/" className="inline-flex flex-col leading-none">
-              <span className="flex items-baseline gap-2">
-                <span className="font-script text-4xl text-[#4ADE80]">Aayesh</span>
-                <span className="font-display text-3xl font-bold italic text-[#EF4444]">
+            <Link to="/" className="inline-flex flex-col items-start gap-2">
+              <span className="inline-flex flex-col items-end leading-none">
+                <span className="font-script text-4xl text-[#4ADE80] sm:text-5xl">
+                  Aayesh
+                </span>
+                <span className="font-script -mt-1 text-xl text-[#EF4444] sm:text-2xl">
                   Caterer
                 </span>
               </span>
-              <span className="mt-1.5 inline-block w-fit rounded bg-[#B91C1C] px-2.5 py-0.5 text-[10px] font-bold tracking-[0.26em] text-white uppercase">
+              <span className="inline-block w-fit rounded bg-[#B91C1C] px-2.5 py-0.5 text-[10px] font-bold tracking-[0.26em] text-white uppercase">
                 {siteData.company.tagline}
               </span>
             </Link>

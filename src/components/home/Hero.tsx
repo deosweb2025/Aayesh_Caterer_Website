@@ -84,15 +84,14 @@ export default function Hero() {
             </p>
           </div>
 
-          <h1
-            data-hero-reveal
-            className="mt-4 flex flex-wrap items-baseline justify-center gap-x-2.5 gap-y-1 leading-none sm:mt-3 sm:gap-x-3"
-          >
-            <span className="font-script text-[3.35rem] text-[#4ADE80] drop-shadow-[0_3px_14px_rgba(0,0,0,0.8)] sm:text-7xl lg:text-8xl">
-              Aayesh
-            </span>
-            <span className="font-display text-[2.65rem] font-bold italic tracking-wide text-[#F87171] drop-shadow-[0_3px_14px_rgba(0,0,0,0.85)] sm:text-6xl lg:text-7xl">
-              Caterer
+          <h1 data-hero-reveal className="mt-4 flex justify-center">
+            <span className="inline-flex flex-col items-end leading-none">
+              <span className="font-script text-[3.5rem] text-[#4ADE80] drop-shadow-[0_3px_14px_rgba(0,0,0,0.85)] sm:text-7xl lg:text-8xl">
+                Aayesh
+              </span>
+              <span className="font-script -mt-1 pr-1 text-[1.85rem] text-[#EF4444] drop-shadow-[0_3px_14px_rgba(0,0,0,0.85)] sm:-mt-2 sm:text-4xl lg:text-5xl">
+                Caterer
+              </span>
             </span>
           </h1>
 

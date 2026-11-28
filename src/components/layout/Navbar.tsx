@@ -22,36 +22,35 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
-        useLightBar
+      className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${useLightBar
           ? "border-b border-[#C59B43]/25 bg-[#FAF7F0]/95 py-2.5 shadow-sm backdrop-blur-md"
           : "bg-gradient-to-b from-[#141210]/85 via-[#141210]/45 to-transparent py-4"
-      }`}
+        }`}
     >
       <Container className="flex items-center justify-between gap-4">
-        {/* Brand Lockup */}
+        {/* Pure-Text Brand Lockup */}
         <Link
           to="/"
           className="group flex flex-col leading-none focus-visible:outline-2 focus-visible:outline-[#C59B43]"
         >
-          <div className="flex items-baseline gap-1.5">
+          <div className="inline-flex flex-col items-end leading-none">
             <span
-              className={`font-script text-2xl sm:text-3xl transition-colors ${
+              className={`font-script text-2xl transition-colors sm:text-3xl ${
                 useLightBar ? "text-[#15803D]" : "text-[#4ADE80]"
               }`}
             >
               Aayesh
             </span>
             <span
-              className={`font-display text-lg font-bold italic tracking-wide sm:text-xl ${
-                useLightBar ? "text-[#B91C1C]" : "text-[#F87171]"
+              className={`font-script -mt-1 text-sm sm:text-base ${
+                useLightBar ? "text-[#B91C1C]" : "text-[#EF4444]"
               }`}
             >
               Caterer
             </span>
           </div>
           <span
-            className={`mt-0.5 text-[9px] font-bold tracking-[0.28em] uppercase ${
+            className={`mt-1 text-[8.5px] font-bold tracking-[0.26em] uppercase ${
               useLightBar ? "text-[#5C554C]" : "text-[#E2C57E]"
             }`}
           >
@@ -67,12 +66,11 @@ export default function Navbar() {
               to={item.path}
               end={item.path === "/"}
               className={({ isActive }) =>
-                `relative py-1 text-xs font-semibold uppercase tracking-[0.18em] transition-colors ${
-                  isActive
-                    ? useLightBar
-                      ? "text-[#B91C1C]"
-                      : "text-[#E2C57E]"
-                    : useLightBar
+                `relative py-1 text-xs font-semibold uppercase tracking-[0.18em] transition-colors ${isActive
+                  ? useLightBar
+                    ? "text-[#B91C1C]"
+                    : "text-[#E2C57E]"
+                  : useLightBar
                     ? "text-[#1A1714] hover:text-[#B91C1C]"
                     : "text-white/90 hover:text-[#E2C57E]"
                 }`
@@ -105,11 +103,10 @@ export default function Navbar() {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
-            className={`flex h-10 w-10 items-center justify-center rounded-full border transition lg:hidden cursor-pointer ${
-              useLightBar
+            className={`flex h-10 w-10 items-center justify-center rounded-full border transition lg:hidden cursor-pointer ${useLightBar
                 ? "border-[#1A1714]/15 bg-white text-[#1A1714]"
                 : "border-white/25 bg-black/30 text-white"
-            }`}
+              }`}
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -134,10 +131,9 @@ export default function Navbar() {
                   end={item.path === "/"}
                   onClick={() => setMobileOpen(false)}
                   className={({ isActive }) =>
-                    `rounded-lg px-3 py-3 text-sm font-semibold uppercase tracking-[0.18em] transition ${
-                      isActive
-                        ? "bg-white/10 text-[#E2C57E]"
-                        : "text-white/90 hover:bg-white/5 hover:text-[#E2C57E]"
+                    `rounded-lg px-3 py-3 text-sm font-semibold uppercase tracking-[0.18em] transition ${isActive
+                      ? "bg-white/10 text-[#E2C57E]"
+                      : "text-white/90 hover:bg-white/5 hover:text-[#E2C57E]"
                     }`
                   }
                 >
